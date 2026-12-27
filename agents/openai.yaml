@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goetia Preflight"
+  short_description: "Run 18 website checks before launch"
+  default_prompt: "Use $goetia-preflight to check this website before publishing."
