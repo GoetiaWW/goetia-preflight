@@ -1,17 +1,64 @@
-# Goetia Preflight
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference) and (max-width: 620px), (prefers-reduced-motion: no-preference) and (min-width: 768px) and (max-width: 940px)" srcset="https://raw.githubusercontent.com/GoetiaWW/goetia-preflight/main/assets/knot-mobile.webp">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/GoetiaWW/goetia-preflight/main/assets/knot.webp">
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 940px)" srcset="https://raw.githubusercontent.com/GoetiaWW/goetia-preflight/main/assets/knot-mobile-still.webp">
+    <img width="100%" src="./assets/knot-still.webp" alt="Goetia Preflight by Dev.Goetia">
+  </picture>
+</p>
 
-Final release verification. Run 18 browser checks and reconcile release evidence before recommending launch.
+<p align="center">
+  <strong>18 browser checks before you launch.</strong><br>
+  Review forms, navigation and bilingual layouts before handing a site to a client.
+</p>
 
-## Use
+<p align="center">
+  <a href="#install"><img width="124" src="./assets/install.png" alt="Install Goetia Preflight"></a>
+  <a href="./SKILL.md"><img width="124" src="./assets/read.png" alt="Read skill instructions"></a>
+</p>
 
-Clone this repository into your coding assistant's skills directory under `goetia-preflight`, or open [SKILL.md](SKILL.md) and provide it as instructions.
+## A form on a narrow screen
 
-> Use $goetia-preflight to check staging before launch and report missing evidence.
+A form looks fine on desktop. At 320px, can a visitor open the menu, reach the form, read an error in Arabic and try again without losing their place?
 
-## Goetia skills
+Goetia Preflight reports **Ready**, **Blocked** or **Incomplete**. Each failure includes the route, viewport, evidence and retest steps.
 
-- [/goetiamode](https://github.com/GoetiaWW/goetiamode) — Development and orchestration
-- [/goetiaui](https://github.com/GoetiaWW/goetiaui) — Design and user experience
-- [/goetiasec](https://github.com/GoetiaWW/goetiasec) — Security and protection
-- [/goetiaspeed](https://github.com/GoetiaWW/goetiaspeed) — Performance and optimization
-- [/goetia-preflight](https://github.com/GoetiaWW/goetia-preflight) — Final release verification
+## Install
+
+Run the Git command for your assistant once. Open a fresh session in your project and try the prompt. If the skill is already installed, skip the clone.
+
+### Codex
+
+```sh
+git clone https://github.com/GoetiaWW/goetia-preflight.git "$HOME/.agents/skills/goetia-preflight"
+```
+
+```text
+$goetia-preflight Review staging at 320px, 360px and 1440px in both languages.
+Do not submit forms or publish. Flag anything you cannot verify.
+```
+
+### Claude Code
+
+```sh
+git clone https://github.com/GoetiaWW/goetia-preflight.git "$HOME/.claude/skills/goetia-preflight"
+```
+
+```text
+/goetia-preflight Review staging at 320px, 360px and 1440px in both languages.
+Do not submit forms or publish. Flag anything you cannot verify.
+```
+
+### Other assistants
+
+Provide [SKILL.md](./SKILL.md) as instructions with the relevant project context. Share only sanitized examples. Browser checks require a browser. Record inaccessible pages as unverified. A release recommendation does not authorize deployment.
+
+<p align="center"><img src="./assets/thread.png" width="460" alt=""></p>
+
+<p align="center">
+  <a href="https://github.com/GoetiaWW/goetiamode">GoetiaMode</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetiaui">GoetiaUI</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetiasec">GoetiaSec</a> &nbsp; &nbsp;
+  <a href="https://github.com/GoetiaWW/goetiaspeed">GoetiaSpeed</a> &nbsp; &nbsp;
+  <strong>Goetia&nbsp;Preflight</strong>
+</p>
